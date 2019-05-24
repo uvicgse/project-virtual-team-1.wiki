@@ -5,7 +5,8 @@ This page is to outline the development processes to be used on this project.
 ## Starting work on an issue
 1. Assign the issue to yourself on Github and move it to in progress on the kanban board.
 2. Create a new branch to work on with `git checkout -b "Issue-#-Short-Description"`and then push it with `git push --set-upstream origin branchname` this can also be done through the Github UI
-3. Make your changes
+3. If you're fixing a bug make a screen cap to show what's broken for the demo
+4. Make your changes
 
 ## Finishing work on an issue
 1. Make sure all your changes are pushed to the remote branch
