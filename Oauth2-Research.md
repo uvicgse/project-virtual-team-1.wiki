@@ -12,12 +12,12 @@
     * This is where clientSecret and clientID are set from the Github application.
 1. The githubOauth const is initialized for triggering Oauth throughout the application.
 1. `authenticateUser(callback)`, can then be called from anywhere in the application. 
-1. The user will be presented with a window, prompting them to login to their Github account, and authorize this application to access certain resources. 
+1. The user will be presented with a window, prompting them to login to their Github account, and authorize this application to access certain resources on their account. 
 1. If the user accepts, then the access token is returned to `authenticateUser` function as promise.
-1. The token is then stored to the file system and used to initialize our instance of `octonode`.
+1. The token is then stored to the file system and used to initialize the instance of `octonode`.
+1. 
 
-
-## Setting up With Github
+## Setting up With Github Application
 1. The application must be authorized with Github, [here](https://github.com/settings/applications/new)
 	* a client Id, and client secret are provided once the application is created. These values must be stored in the `app/misc/authenticate.ts` file, inside the `OauthConfig` object.
 ```ts
