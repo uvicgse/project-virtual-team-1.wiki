@@ -1,0 +1,48 @@
+## Useful Resources
+* [Github Api]('https://developer.github.com/v3')
+* [Github API-NewAuthorization](https://developer.github.com/v3/oauth_authorizations/#create-a-new-authorization)
+* [Github - Building Oauth Apps]('https://developer.github.com/apps/building-oauth-apps/authorizing-oauth-apps/#non-web-application-flow')
+* [Octonode]('https://github.com/pksunkara/octonode')
+* [Electron Oath2 Tutorial]('https://medium.com/linagora-engineering/using-oauth-in-an-electron-application-abb0376c2ae0')
+
+## Authentication Flow
+1. The electron-oauth2 package is imported to reduce code clutter.
+1. An Oauth configuration object is initialized in `app/misc/authenticate.ts`.
+    * This is where clientSecret and clientID are set from the Github application.
+1. The githubOauth const is initialized for triggering Oauth throughout the application.
+1. `authenticateUser(callback)`, can then be called from anywhere in the application. 
+1. The user will be presented with a window, prompting them to login to their Github account, and authorize this application to access certain resources. 
+1. If the user accepts, then the access token is returned to `authenticateUser` function as promise.
+1. The token is then stored to the file system and used to initialize our instance of `octonode`.
+
+
+## Setting up With Github
+1. The application must be authorized with Github, [here]('https://github.com/settings/applications/new')
+	* a client Id, and client secret are provided once the application is created. These values must be stored in the `app/misc/authenticate.ts` file, inside the `OauthConfig` object.
+	* ```ts
+	const OauthConfig = {
+  clientId: 'CLIENT_ID',
+  clientSecret: 'CLIENT_SECRET',
+  authorizationUrl: 'https://github.com/login/oauth/authorize',
+  tokenUrl: 'https://github.com/login/oauth/access_token',
+  useBasicAuthorizationHeader: false,
+  redirectUri: 'http://localhost'
+};
+```
+
+## Todo
+* Create [new application]('https://github.com/settings/applications/new') under Visual Git account
+* test
+
+## Done
+* Write function to present user with Oauth login, and acquire access token.
+	* `authenticateUser(callback)`
+* Write functions for storing and retrieving access token from file system
+	* `encryptAccessToken(accessToken)`
+	* `getAccesToken()`
+* Write function to trigger Oauth flow in authentication component
+	* `authenticateGithub()`
+	
+## Misc Notes
+* Owner may need to register Oauth tokens
+* nodegit, and octonode used for github interfacing functions
