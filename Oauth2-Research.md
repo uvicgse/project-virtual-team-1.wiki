@@ -34,14 +34,17 @@ const OauthConfig = {
 ## Todo
 * Create [new application]('https://github.com/settings/applications/new') under Visual Git account.
 * Implement access token into `nodegit` package.
+* Securely store client ID and secret.
+
 ## Done
 * Write function to present user with Oauth login, and acquire access token.
 	* `authenticateUser(callback)`
 * Write functions for storing and retrieving access token from file system.
 	* `encryptAccessToken(accessToken)`
-	* `getAccesToken()`
+	* `getAccessToken()`
 * Write function to trigger Oauth flow in authentication component.
 	* `authenticateGithub()`
+
 	
 ## Misc Notes
 * Owner may need to register Oauth tokens
