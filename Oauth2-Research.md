@@ -20,16 +20,31 @@
 ## Setting up With Github Application
 1. The application must be authorized with Github, [here](https://github.com/settings/applications/new)
 	* a client Id, and client secret are provided once the application is created. These values must be stored in the `app/misc/authenticate.ts` file, inside the `OauthConfig` object.
-```ts
-const OauthConfig = {
-  clientId: 'CLIENT_ID',
-  clientSecret: 'CLIENT_SECRET',
-  authorizationUrl: 'https://github.com/login/oauth/authorize',
-  tokenUrl: 'https://github.com/login/oauth/access_token',
-  useBasicAuthorizationHeader: false,
-  redirectUri: 'http://localhost'
-}
-```
+    ```ts
+    const OauthConfig = {
+      clientId: 'CLIENT_ID',
+      clientSecret: 'CLIENT_SECRET',
+      authorizationUrl: 'https://github.com/login/oauth/authorize',
+      tokenUrl: 'https://github.com/login/oauth/access_token',
+      useBasicAuthorizationHeader: false,
+      redirectUri: 'http://localhost'
+    }
+    ```
+
+2. Calls using octonode are otherwise the same, but using the client ID/secret instead of username/password during initial authentication:
+
+    ```ts
+    var client = github.client({
+      id: 'CLIENT_ID',
+      secret: 'CLIENT_SECRET'
+    });
+    ```
+    ```ts
+    github.auth.config({
+      id: 'CLIENT_ID',
+      secret: 'CLIENT_SECRET'
+    }).login({"scopes": loginScopes, "note": Math.random().toString()}, callback_function);
+    ```
 
 ## Todo
 * Create [new application]('https://github.com/settings/applications/new') under Visual Git account.
