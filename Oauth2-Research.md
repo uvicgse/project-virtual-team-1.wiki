@@ -5,6 +5,7 @@
 * [Octonode](https://github.com/pksunkara/octonode)
 * [Nodegit API](https://www.nodegit.org)
 * [Electron Oath2 Tutorial](https://medium.com/linagora-engineering/using-oauth-in-an-electron-application-abb0376c2ae0)
+* [Using OAuth with Git](https://github.blog/2012-09-21-easier-builds-and-deployments-using-git-over-https-and-oauth/#using-oauth-with-git)
 
 ## Authentication Flow
 1. The electron-oauth2 package is imported and used to reduce code clutter.
@@ -45,6 +46,8 @@
       secret: 'CLIENT_SECRET'
     }).login({"scopes": loginScopes, "note": Math.random().toString()}, callback_function);
     ```
+3. Calls using NodeGit are the same, except that the username is set to the OAuth token obtained for the session, and the password is left blank (or, alternatively, set to `x-oauth-basic`)
+
 
 ## Todo
 * Create [new application]('https://github.com/settings/applications/new') under Visual Git account.
