@@ -2,6 +2,7 @@
 1. Uninstall current version of node and nvm
 1. Install Python 2.7 (Make sure 3 is disabled)
 1. Install the latest version of [node](https://nodejs.org/en/) (tested with 10.15.3 and 12.3.1)
+   1. Make sure to install the optional build tools when prompted
 1. Run npm install
 1. Things should run
 
