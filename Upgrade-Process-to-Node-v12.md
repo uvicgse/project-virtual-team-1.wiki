@@ -4,6 +4,7 @@
 1. Install the latest version of [node](https://nodejs.org/en/) (tested with 10.15.3 and 12.3.1)
    1. Make sure to install the optional build tools when prompted
 1. Run npm install
-1. Things should run
+1. Things should run as usual
+   1. If you want to verify your install run `process.versions.electron` in the console, should return 5.0.0
 
 If you add a new package run .\node_modules\.bin\electron-rebuild.cmd
