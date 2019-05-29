@@ -2,7 +2,7 @@ IF YOU HAVE ALREADY CLONED THE REPO, DELETE THE FOLDER ON YOUR COMPUTER. YOU SHO
 
 Download and install npm and node from [here](https://nodejs.org/en/)
 
-The installer will ask if you want to install other build tools like python 2, click yes.
+The installer will ask if you want to install other optional build tools like python 2, click yes.
 
 Check your version with `node -v`, project has been tested with 10.15.3 and 12.3.1
 
