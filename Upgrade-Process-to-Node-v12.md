@@ -1,4 +1,3 @@
-**NOTE: Only for branch #26 at the moment**
 ## Instructions
 1. Uninstall current version of node and nvm
 1. Install Python 2.7 (Make sure 3 is disabled)
