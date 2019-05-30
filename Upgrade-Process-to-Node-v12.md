@@ -10,3 +10,8 @@
 If you add a new package run 
 .\node_modules\.bin\electron-rebuild.cmd (for Windows) 
 $(npm bin)/electron-rebuild (for Mac)
+
+Note: 
+* On windows some people may have an issue while running npm install (nodegit not installing). Use the following command as admin:
+```npm install --global --production windows-build-tools```
+* probably need to get a fresh copy of repo and then run npm install after this.
