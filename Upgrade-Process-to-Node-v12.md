@@ -7,4 +7,6 @@
 1. Things should run as usual
    1. If you want to verify your install run `process.versions.electron` in the console, should return 5.0.0
 
-If you add a new package run .\node_modules\.bin\electron-rebuild.cmd
+If you add a new package run 
+.\node_modules\.bin\electron-rebuild.cmd (for Windows) 
+$(npm bin)/electron-rebuild (for Mac)
