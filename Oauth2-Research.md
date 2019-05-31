@@ -69,3 +69,4 @@
 1. (feat) Implement Oauth Window to Appear When User Signs in After Auth Page
 1. (bug) Fix Mac Trying to Login With Oauth After Having Already Authenticated the App Before
 1. (bug) Update Sign Out to Remove `data.json`
+1. (misc) Create Config File to Keep Oauth App Variables From Being Pushed to the Remote Repo
