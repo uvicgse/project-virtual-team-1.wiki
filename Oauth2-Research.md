@@ -63,7 +63,8 @@
 * Write function to trigger Oauth flow in authentication component.
 	* `authenticateGithub()`
 
-	
-## Misc Notes
-* Owner may need to register Oauth tokens
-* nodegit, and octonode used for github interfacing functions
+## Must be Done
+* (feat) Create Function for Logging in With Saved Token
+* (bug) Replace Git.Cred with Actual Values Instead of Empty Strings
+* (feat) Implement Oauth Window to Appear When User Signs in After Auth Page
+* (bug) Fix Mac Trying to Login With Oauth After Having Already Authenticated the App Before
