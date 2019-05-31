@@ -64,7 +64,8 @@
 	* `authenticateGithub()`
 
 ## Must be Done
-* (feat) Create Function for Logging in With Saved Token
-* (bug) Replace Git.Cred with Actual Values Instead of Empty Strings
-* (feat) Implement Oauth Window to Appear When User Signs in After Auth Page
-* (bug) Fix Mac Trying to Login With Oauth After Having Already Authenticated the App Before
+1. (feat) Create Function for Logging in With Saved Token
+1. (bug) Replace Git.Cred with Actual Values Instead of Empty Strings
+1. (feat) Implement Oauth Window to Appear When User Signs in After Auth Page
+1. (bug) Fix Mac Trying to Login With Oauth After Having Already Authenticated the App Before
+1. (bug) Update Sign Out to Remove `data.json`
