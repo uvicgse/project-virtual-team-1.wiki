@@ -60,7 +60,7 @@ project-virtual-team-1 $ git branch
    5. Describe your changes
    6. Set the assignee, label and milestone appropriately
    7. Click create pull request
-4. Get 2 people to review (1 not in your group)
+4. Get 3 people to review (1 not in your group)
 5. Merge your changes with the merge commit option
 6. Move the issue to done on the kanban board
 7. Close the issue and delete your branch
