@@ -71,3 +71,4 @@
 1. (bug) Update Sign Out to Remove `data.json`(DP/NN)
 1. (misc) Create Config File to Keep Oauth App Variables From Being Pushed to the Remote Repo(DP/NN)
 1. (misc) Fix Security Warning in Console (DP/NN)
+1. (bug) Remove Sign Out Button (Maybe we can use, revoke token...?)
