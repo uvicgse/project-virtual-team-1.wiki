@@ -4,3 +4,4 @@ Welcome to the project-virtual-team-1 wiki!
 * [[Upgrade Process to Node v12|Upgrade-Process-to-Node-v12]]
 * [[Oauth2 Research|Oauth2-Research]]
 * [[Graphing Introduction|Graphing-with-vis.js]]
+* [[Research: Future Upgrade Instructions towards Angular 8|Research:-Future-Upgrade-Instructions-for-VisualGit-towards-Angular-8]]
