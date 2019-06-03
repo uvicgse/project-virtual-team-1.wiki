@@ -1,4 +1,3 @@
-# Upgrade Instructions for VisualGit towards Angular 8
 Angular recommends not to upgrade across multiple major versions. The current project is built on Angular 2.0.0-rc.1 with the next major version as Angular 4. The following describes general and project-specific upgrade steps for VisualGit.
 
 ## General Update Steps
