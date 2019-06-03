@@ -64,8 +64,8 @@
 	* `authenticateGithub()`
 
 ## Must be Done
-1. ~~(feat) Create Function for Logging in With Saved Token~~(DP)
 1. (bug) Replace Git.Cred with Actual Values Instead of Empty Strings(NN)
+1. ~~(feat) Create Function for Logging in With Saved Token~~(DP)
 1. ~~(feat) Implement Oauth Window to Appear When User Signs in After Auth Page(NN)~~
 1. ~~(bug) Fix Mac Trying to Login With Oauth After Having Already Authenticated the App Before~~(DP)
 1. (misc) Create Config File to Keep Oauth App Variables From Being Pushed to the Remote Repo(DP/NN)
