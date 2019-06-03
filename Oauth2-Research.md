@@ -73,3 +73,4 @@
 1. (misc) Fix Security Warning in Console (DP/NN)
 1. (bug) Remove Sign Out Button (Maybe we can use, revoke token...?)
 1. (bug) Display Username Throwing error
+1. (bug) getUsername() Throwing error
