@@ -46,6 +46,7 @@ repository.mergeBranches(to, from, signature, mergePreference, mergeOptions).the
   // Use oid
 });
 ```
+**note: merge conflicts will probably need to be handled here**
 ## To Do
 * Allow the user to edit the address of the remote upstream repository
 * Allow the user to view the origin and remote
