@@ -48,12 +48,6 @@
     ```
 3. Calls using NodeGit are the same, except that the username is set to the OAuth token obtained for the session, and the password is left blank (or, alternatively, set to `x-oauth-basic`)
 
-
-## Todo
-* Create [new application]('https://github.com/settings/applications/new') under Visual Git account.
-* Implement access token into `nodegit` package.
-* Securely store client ID and secret.
-
 ## Done
 * Write function to present user with Oauth login, and acquire access token.
 	* `authenticateUser(callback)`
