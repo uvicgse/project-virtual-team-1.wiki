@@ -57,15 +57,12 @@
 * Write function to trigger Oauth flow in authentication component.
 	* `authenticateGithub()`
 
-## Must be Done
-1. (bug) Replace Git.Cred with Actual Values Instead of Empty Strings(NN)
-1. ~~(feat) Create Function for Logging in With Saved Token~~(DP)
-1. ~~(feat) Implement Oauth Window to Appear When User Signs in After Auth Page(NN)~~
-1. ~~(bug) Fix Mac Trying to Login With Oauth After Having Already Authenticated the App Before~~(DP)
-1. (misc) Create Config File to Keep Oauth App Variables From Being Pushed to the Remote Repo(DP/NN)
-1. (misc) ~~Fix Security Warning in Console~~ (Probably Cannot be Fixed...)
-1. (bug) ~~Display Username Throwing error~~(DP)
-1. (bug) ~~getUsername() Throwing error~~(DP)
-1. (bug) Update Sign Out to Remove `data.json`(DP/NN)
-1. (bug) Remove Sign Out Button (Maybe we can use, revoke token...?)
-
+## TODO
+1. Create Signout Function
+  * Specifically for clearing the cache of electron, so different users can login...
+1. Properly Store Access Token in Memory After First Login
+1. Check Out the getCredentials() function
+1. Revoke Token Without Redirect?
+1. Fix the Scope Issue
+1. Investigate Refresh Token
+1. Test the Sign in Later Functionality
