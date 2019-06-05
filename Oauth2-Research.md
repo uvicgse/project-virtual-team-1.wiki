@@ -59,7 +59,7 @@
 
 ## TODO
 1. Create Signout Function
-  * Specifically for clearing the cache of electron, so different users can login...
+      * Specifically for clearing the cache of electron, so different users can login...
 1. Properly Store Access Token in Memory After First Login
 1. Check Out the getCredentials() function
 1. Revoke Token Without Redirect?
