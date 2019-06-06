@@ -58,12 +58,13 @@
 	* `authenticateGithub()`
 
 ## TODO
-1. Create Signout Function
-      * Specifically for clearing the cache of electron, so different users can login...
+### Before Closing Branch
 1. Properly Store Access Token in Memory After First Login
 1. Check Out the getCredentials() function
-1. Revoke Token Without Redirect?
 1. Fix the Scope Issue
-1. Investigate Refresh Token
 1. Test the Sign in Later Functionality
 1. Delete data.json if Failed Credentials
+### On New Branch
+1. Create Signout Function
+      * Specifically for clearing the cache of electron, so different users can login...
+1. Revoke Token Without Redirect?
