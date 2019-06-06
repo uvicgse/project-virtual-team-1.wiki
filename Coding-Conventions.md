@@ -6,6 +6,8 @@ First, let us see how we want to do error handling during .then() chain and then
 
 ![ErrorHandling](https://github.com/Unimax/studentcorner/blob/master/errorHandling.JPG)
 
+try this code in you console -> [sampleCode](https://github.com/Unimax/studentcorner/blob/master/errorHandling.js) 
+
 ## Now some details : (for simplicity assume deferred means the same as a promise if you don't know anything read this -> [Link](https://stackoverflow.com/questions/6801283/what-are-the-differences-between-deferred-promise-and-future-in-javascript))
 
 * So we have `deferred.then( doneCallback, failCallback )` wanna read more? [Link](https://api.jquery.com/deferred.then/)
