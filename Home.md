@@ -6,3 +6,4 @@ Welcome to the project-virtual-team-1 wiki!
 * [[Graphing Introduction|Graphing-with-vis.js]]
 * [[Research: Future Upgrade Instructions towards Angular 8|Research:-Future-Upgrade-Instructions-for-VisualGit-towards-Angular-8]]
 * [[Research: Syncing from a Fork|Syncing Feature Research]]
+* [[Coding Conventions]]
