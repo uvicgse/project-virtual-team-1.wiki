@@ -15,18 +15,18 @@ That is why some places in the code you will see
 
 ![eh2](https://github.com/Unimax/studentcorner/blob/master/errorHandling2.JPG)
 
-**We can but let us choose not to use this shit!!!!**
+**We can do this. but, let us choose not to use this shit!!!!**
 
 But we mostly use `deferred.then( func )` everywhere
 
 * Another thing is `.done()` don't have a `failCallBack` wanna read more? [Link](http://api.jquery.com/deferred.done/)
 
-So, we can do `.done().done().then().then().done().then() ….etc`
+So, we can do this too `.then().done().done().then().then().done().then() ….etc`
 	
-**But let us choose not to do this shit too!!!**
+**But, let us choose not to do this shit too!!!**
 
 * Finally, `deferred.catch( func )` is an alias to `deferred.then( null, func `) [Link](https://api.jquery.com/deferred.catch/)
 	
-	So, we are only using `.then()` everywhere. We don't even need to use `.done()` and `.catch()` is our preferred way to capture the error.
+	So, we are only using `.then()` everywhere. We don't even need to use `.done()` and `.catch()` is our preferred way to capture the error. Lastly .`then().catch().then().catch()` is fair if you want do error handling for each then() operation.
 
 more on the same topic : [stackoverflow](https://stackoverflow.com/questions/5436327/jquery-deferreds-and-promises-then-vs-done)
