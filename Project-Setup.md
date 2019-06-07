@@ -21,3 +21,10 @@ Run `npm install`
 Run `npm start` (Windows) or `npm run macstart` (Mac)
 
 When the application runs, the sign-in page will show. Type in your GitHub credentials to see if it signs you in. 
+
+If you end up having troubles with running `npm install` an alternative is using yarn.
+1. Install yarn by following the steps [here](https://yarnpkg.com/en/docs/install#windows-stable)
+1. Delete your node modules folder and your package lock file
+1. Run `yarn install`
+1. Run either `yarn start` or `npm start`
+1. When committing changes make sure to not commit your package lock file
