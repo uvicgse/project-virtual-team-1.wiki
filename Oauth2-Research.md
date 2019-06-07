@@ -59,7 +59,7 @@
 
 ## TODO
 ### Before Closing Branch
-1. Properly Store Access Token in Memory After First Login
+1. ~~Properly Store Access Token in Memory After First Login~~
 1. Check Out the getCredentials() function
 1. Fix the Scope Issue
 1. Test the Sign in Later Functionality
