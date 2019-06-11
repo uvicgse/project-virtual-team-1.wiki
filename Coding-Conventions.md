@@ -31,6 +31,6 @@ So, we can do this too `.then().done().done().then().then().done().then() ….et
 
 * Finally, `deferred.catch( func )` is an alias to `deferred.then( null, func `) [Link](https://api.jquery.com/deferred.catch/)
 	
-	So, we are only using `.then()` everywhere. We don't even need to use `.done()` and `.catch()` is our preferred way to capture the error. Lastly .`then().catch().then().catch()` is fair if you want do error handling for each then() operation.
+	So, we are only using `.then()` everywhere. We don't even need to use `.done()` and `.catch()`. But these function make code more readable. Lastly a usecase like .`then().catch().then().catch()` is fair if you want do error handling for each then() operation.
 
 more on the same topic : [stackoverflow](https://stackoverflow.com/questions/5436327/jquery-deferreds-and-promises-then-vs-done)
