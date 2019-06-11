@@ -17,7 +17,9 @@ That is why some places in the code you will see
 
 ![eh2](https://github.com/Unimax/studentcorner/blob/master/errorHandling2.JPG)
 
-**We can do this. but, let us choose not to use this shit!!!!**
+Note: this catch/failCallback will work for the .open(repo) function in the above example, not the code you write as a successCallback.
+
+**We can do this. but, let us choose not to this way!!!!**
 
 But we mostly use `deferred.then( func )` everywhere
 
@@ -25,7 +27,7 @@ But we mostly use `deferred.then( func )` everywhere
 
 So, we can do this too `.then().done().done().then().then().done().then() ….etc`
 	
-**But, let us choose not to do this shit too!!!**
+**But, let us choose not to do this way!!!**
 
 * Finally, `deferred.catch( func )` is an alias to `deferred.then( null, func `) [Link](https://api.jquery.com/deferred.catch/)
 	
