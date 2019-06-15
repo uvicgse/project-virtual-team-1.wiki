@@ -17,6 +17,7 @@ Updated all issues labeled as bugs to have consistent "Steps to reproduce" and "
 
 ## Unreproducible
 [\#5](https://github.com/uvicgse/project-virtual-team-1/issues/5): Linked issue to \#3. Currently unreproducible due to issue [\#3](https://github.com/uvicgse/project-virtual-team-1/issues/3). Possibly resolved by OAuth updates ([\#19](https://github.com/uvicgse/project-virtual-team-1/issues/19)/[\#100](https://github.com/uvicgse/project-virtual-team-1/issues/100))  
+### HELP REQUESTED:
 [\#11](https://github.com/uvicgse/project-virtual-team-1/issues/11): Unreproducible due to no forked lists showing.  
 [\#42](https://github.com/uvicgse/project-virtual-team-1/issues/42): As this is an intermittent issue it is not necessarily reproducible. Updated description.  
 [\#45](https://github.com/uvicgse/project-virtual-team-1/issues/45): Currently produces a different error. Commented a screenshot of the new error. It's possible that OAuth fixed the initial SSH error callback, but some unsupported credentials are now being called.  
