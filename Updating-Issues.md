@@ -37,4 +37,4 @@ It's possible to close these issues, but a final review should be conducted to e
 
 ## New Issues
 [\#158](https://github.com/uvicgse/project-virtual-team-1/issues/158): Repository list is inconsistent upon repeated searches  
-[\#159](https://github.com/uvicgse/project-virtual-team-1/issues/159): When investigating \#103 I found that you cannot edit files if the diff panel is open.
+[\#159](https://github.com/uvicgse/project-virtual-team-1/issues/159): When investigating [\#103](https://github.com/uvicgse/project-virtual-team-1/issues/103) I found that you cannot edit files if the diff panel is open.
