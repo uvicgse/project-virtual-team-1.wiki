@@ -19,7 +19,6 @@ Updated all issues labeled as bugs to have consistent "Steps to reproduce" and "
 [\#5](https://github.com/uvicgse/project-virtual-team-1/issues/5): Linked issue to \#3. Currently unreproducible due to issue [\#3](https://github.com/uvicgse/project-virtual-team-1/issues/3). Possibly resolved by OAuth updates ([\#19](https://github.com/uvicgse/project-virtual-team-1/issues/19)/[\#100](https://github.com/uvicgse/project-virtual-team-1/issues/100))  
 ### HELP REQUESTED:
 [\#11](https://github.com/uvicgse/project-virtual-team-1/issues/11): Unreproducible due to no forked lists showing.  
-[\#42](https://github.com/uvicgse/project-virtual-team-1/issues/42): As this is an intermittent issue it is not necessarily reproducible. Updated description.  
 [\#45](https://github.com/uvicgse/project-virtual-team-1/issues/45): Currently produces a different error. Commented a screenshot of the new error. It's possible that OAuth fixed the initial SSH error callback, but some unsupported credentials are now being called.  
 
 [\#27](https://github.com/uvicgse/project-virtual-team-1/issues/27): Updated description, however I do not have access to a linux machine to test.  
@@ -31,6 +30,7 @@ Updated all issues labeled as bugs to have consistent "Steps to reproduce" and "
 [\#15](https://github.com/uvicgse/project-virtual-team-1/issues/15): "Graph shows even if not logged in. Issue seems to be resolved." Screenshot added.  
 [\#28](https://github.com/uvicgse/project-virtual-team-1/issues/28): Updated description and link to similar issue, however unreproducible at this time. Closing as unable to reproduce. 
 [\#40](https://github.com/uvicgse/project-virtual-team-1/issues/40): Not reproducible since compiling the code requires running `npm start` which does not run in the same console window that opened the current instance of VisualGit until that instance is closed. Opening a second instance of VisualGit does not affect the first one. Unless updated steps to reproduce are provided this issue should be marked as closed.  
+[\#42](https://github.com/uvicgse/project-virtual-team-1/issues/42): As this is an intermittent issue it is not necessarily reproducible. Updated description.
 
 ## New Issues
 [\#158](https://github.com/uvicgse/project-virtual-team-1/issues/158): Repository list is inconsistent upon repeated searches  
