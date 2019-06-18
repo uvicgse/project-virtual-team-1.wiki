@@ -25,15 +25,12 @@ Updated all issues labeled as bugs to have consistent "Steps to reproduce" and "
 [\#27](https://github.com/uvicgse/project-virtual-team-1/issues/27): Updated description, however I do not have access to a linux machine to test.  
 [\#41](https://github.com/uvicgse/project-virtual-team-1/issues/41): Updated description, however I do not have access to a linux machine to test.  
 
-## Possible to Close
-It's possible to close these issues, but a final review should be conducted to ensure they are finished.  
-[\#40](https://github.com/uvicgse/project-virtual-team-1/issues/40): Not reproducible since compiling the code requires running `npm start` which does not run in the same console window that opened the current instance of VisualGit until that instance is closed. Opening a second instance of VisualGit does not affect the first one. Unless updated steps to reproduce are provided this issue should be marked as closed.  
-
 ## Resolved & Closed
 [\#12](https://github.com/uvicgse/project-virtual-team-1/issues/12): "The repository list formatting is now consistent as per 50 refresh tests. However, the list of repositories is not - opening a new issue to investigate this."  
 [\#13](https://github.com/uvicgse/project-virtual-team-1/issues/13): "Issue resolved via \#19 / \#100 Credentials are no longer valid with OAuth implementation."  
 [\#15](https://github.com/uvicgse/project-virtual-team-1/issues/15): "Graph shows even if not logged in. Issue seems to be resolved." Screenshot added.  
 [\#28](https://github.com/uvicgse/project-virtual-team-1/issues/28): Updated description and link to similar issue, however unreproducible at this time. Closing as unable to reproduce. 
+[\#40](https://github.com/uvicgse/project-virtual-team-1/issues/40): Not reproducible since compiling the code requires running `npm start` which does not run in the same console window that opened the current instance of VisualGit until that instance is closed. Opening a second instance of VisualGit does not affect the first one. Unless updated steps to reproduce are provided this issue should be marked as closed.  
 
 ## New Issues
 [\#158](https://github.com/uvicgse/project-virtual-team-1/issues/158): Repository list is inconsistent upon repeated searches  
