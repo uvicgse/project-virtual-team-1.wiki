@@ -2,7 +2,7 @@ When creating a new issue, please adhere to the follow style guidelines for cons
 Remember that you can edit your issue, and title after the fact if you feel you've not done enough. You can also edit other people's issues if you see something that they've missed, or found an additional case for which the error occurs.
 
 ## Bugs
-When reporting a bug please provide a descriptive title, and a description of the bug (even if the title "says it all"). Following the description provide the following sections (if applicable), with the same formatting:  
+When reporting a bug please provide a descriptive title, and a description of the bug (even if the title "says it all"). Following the description provide the following sections (if applicable), with the title of each section in **bold**:  
 - **Steps to Reproduce:** a numbered list of steps to reproduce the bug, please include if you need to have a repo open, if you need to be logged in, etc. Be as descriptive as possible in the steps. Include screenshots of specific areas if unique to the bug.
   - If you find more cases for which the bug occurs, please title each of them above the steps title in _italics_
 - **Current Behaviour:** Include a screenshot, and description of what following the steps currently does.
