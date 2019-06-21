@@ -1,0 +1,8 @@
+To implement further drag and drop features 4 steps are required:
+1. Set draggable to true on the desired element.
+1. Implement ondragstart. The dragAndDrop.ts file contains most of the handler functions for these events. This function must set the dataTransfer object in the drag event. The dataTransfer object holds any data that is needed to handle the drop event. This object can only hold a string so a JSON object needs to be converted a string with `JSON.stringify()`. The payload should contain a value for what operation we want to perform as well as the index we wish to perform it on. Other keys can be added if needed. Drag start can also be used to designate the drop zone by adding the .dropzone css class.
+1. The drop zone area needs to be designated as a valid dropzone by adding the `allowDrop()` method to the ondragover event.
+1. Lastly what should happen when you drop the object needs to be defined. This should be done by attaching a handler to ondrop on the dropzone. This handler should reconstruct the data from the datatransfer object with `JSON.parse()` and then whatever action that needs to be performed should be.
+1. (Optional) Anything that needs to be done when you are done dragging should be attached to the ondragend event of the draggable element.
+
+Additionally if you would like to hide an element that contains where the original element is being dragged from you must hide it slightly delayed from the ondragstart event. This can be done by requesting an animation frame with `window.requestAnimationFrame()`
