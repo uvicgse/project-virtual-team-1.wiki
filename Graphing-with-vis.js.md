@@ -1,6 +1,6 @@
 # Visualizations in VisualGit
 VisualGit uses vis.js's Network package to visualize your repository as a linked graph. The documentation can be found [here](https://visjs.org/docs/network/). The main graph is created, sorted, and populated in the `app > misc > graphing.ts` file. The graph's options are created in `app > misc > graphSetup.ts`.
-## Basic Graphing Introduction
+## Graphing.ts Introduction
 ### Defining the Functions
 _Organizing Functions_  
 `processGraph()`: Initializes the graph variables in order to sort commits, and graph them.  
@@ -41,4 +41,38 @@ Following the addition of a specialized node (branch or tag), is the addition of
 **c:** A reference to the _commitHistory_ array that contains a list of all the commits associated with the repository.  
 **bname:** An array of branch names.  
 **tags:** An array of tag names.
+
+## Modules
+The initial modules are initialized in `graphSetup.ts` and are defined on vis.js [here](https://visjs.org/docs/network/#modules). Module definitions can be changed or overwritten in other files as seen in `graphing.ts` when branches and tags are added to the graph, and for the ahead/behind colours of the nodes.  
+
+## Events
+There are a series of [events](https://visjs.org/docs/network/#Events) that can be added to the graph. Some of the these events are triggered by the interaction module definition. They are useful for graph manipulation, and are defined in `graphSetup.ts`.
+
+You can leverage specific events by:  
+`network.on("[event-name]", function(){}` and define what should occur during said event.
+
+# Future Development
+Issue [#197](https://github.com/uvicgse/project-virtual-team-1/issues/197) speaks to a feature requested by the product owner making the graph more readily visible upon initial launch of the program. This will likely be done using the `graphing.ts` and `graphSetup.ts` files and the [vis.js documentation](https://visjs.org/docs/network/).
+
+### Research
+The likely solution to creating a graph that is better viewed upon launch may depend on three key points in vis.js:  
+* [layout](https://visjs.org/docs/network/layout.html)
+* [viewport](https://visjs.org/docs/network/#methodViewport): specifically the focus() method  
+* [groups](https://visjs.org/docs/network/groups.html): [example 1](https://visjs.org/examples/network/nodeStyles/groups.html), [example 2](http://www.howtobuildsoftware.com/index.php/how-do/bUqw/javascript-visjs-visjs-fit-a-set-of-nodes-on-screen)  
+  
+The graph currently sets a randomSeed of 1, with experimentation this can likely be manipulated to the desired effect. Using this in conjunction with setting focus() to the master branch after it's been created, or setting focus() to the head commit should allow the graph to show the important information first.  
+  
+It might be beneficial to experiment with the hierarchical layout as well to see if the graph is generated in a better way. Hierarchical may allow for better layout manipulation, and a horizontal orientation.
+
+Additionally leveraging the [network examples](https://visjs.org/network_examples.html) from vis.js, should help with solving the problems behind the desired out-comes.  
+
+### Using Network Examples
+The examples are a little counter intuitive to use. Open the chosen example, then open the development panel of your browser (usually F12). This should show how the vis.js code is being utilized for reverse engineering of the desired outcome. There will likely be a lot of combination needed to achieve the desired layout options. The various options, like layout, are found within the `html` file as a `<script>`, to utilize these in VisualGit, add these to the `graphSetup.ts` file in the appropriate module definition in the _options_ variable near the beginning of the file.
+
+
+
+
+
+
+
 
