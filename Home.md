@@ -8,3 +8,4 @@ Welcome to the project-virtual-team-1 wiki!
 * [[Research: Syncing from a Fork|Syncing Feature Research]]
 * [[Coding Conventions]]
 * [[Issue Formatting Guidelines]]
+* [[Drag and drop procedure]]
